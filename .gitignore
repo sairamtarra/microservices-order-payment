@@ -1,0 +1,37 @@
+# Maven
+target/
+*.log
+
+# IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# Build
+dependency-reduced-pom.xml
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+
+# Java
+*.class
+
+# Eclipse specific
+.metadata/
+.recommenders/
+
+# Ignore node_modules if any frontend later
+node_modules/
